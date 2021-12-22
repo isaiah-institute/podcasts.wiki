@@ -22,7 +22,9 @@ Before publishing to the world, you can generate the Podcast RSS XML file on you
 Publishing the Podcast RSS XML to the web
 =========================================
 
-This repository is configured to automatically publish all changes pushed to the master branch. After pushing, you can watch the publication status at the [repository settings page](https://github.com/isaiah-institute/podcasts/settings/pages).
+This repository is configured to automatically publish all changes pushed to the master branch. After pushing, you can watch the publication status in the repository's [Pages settings][]. It will be available at https://isaiah-institute.github.io/podcasts/. The individual podcast URL should be linked from there if you updated `index.markdown` correctly.
+
+[Pages settings]: https://github.com/isaiah-institute/podcasts/settings/pages
 
 Hosting
 =======
@@ -30,12 +32,16 @@ Hosting
 Apple
 -----
 
+Our podcasts are published on Apple's Podcasts store.
+
+Manage these at https://podcastsconnect.apple.com
+
 Android
 -------
 
 We use https://subscribeonandroid.com to provide a landing page for Android (or desktop) devices.
 
-SubscribeOnAndroid does not have any sort of registration. Instead, the URL itself contains the full podcast XML path, which it reads and shows the album art from. Example URL:
+Unlike Apple, SubscribeOnAndroid does not have any sort of registration. Instead, the URL itself contains the full podcast XML path, which it reads and shows the album art from. Example URL:
 
     https://subscribeonandroid.com/isaiah-institute.github.io/podcasts/book-of-mormon-prophecy.xml
 
