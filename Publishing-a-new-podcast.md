@@ -45,5 +45,5 @@ Unlike Apple, SubscribeOnAndroid does not have any sort of registration. Instead
 
     https://subscribeonandroid.com/isaiah-institute.github.io/podcasts/book-of-mormon-prophecy.xml
 
-When they detect the page is opened in a browser, it shows Android app options. 
+When they detect the page is opened in a browser, it shows Android app options.  
 When they detect the page is opened in a podcast app, it forwards along the XML content.
